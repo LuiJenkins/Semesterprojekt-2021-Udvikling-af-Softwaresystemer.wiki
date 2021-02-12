@@ -38,5 +38,8 @@
 
 
 **Referat**
-* Punkt
-* Punkt
+* Vi fik udleveret vores belbins roller, hvor vi så diskuteret om det indbyrdes 
+* Vi gik vider med projektforslag
+* Oprettet et Inceptionsdokument, hvor vi fuldte på med de forskellige afsnit vi skal ind på.
+* Sendt en indkaldelse til vejleder til tirsdag d.16
+
