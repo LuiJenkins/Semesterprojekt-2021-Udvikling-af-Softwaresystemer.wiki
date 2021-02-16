@@ -17,21 +17,23 @@
 # Fredag
 
 **Tidspunkt & Lokation**
-* Punkt
-* Punkt
+* 19/02-2021 klokken 09:00
+* Discord
 
 **Forberedelse**
-* Punkt
-* Punkt
+* Læse etivitet 04 og projekt case.
+* Skriv problemstillinger ned.
 
 **Dagsorden**
-* Opfølgning på opgaver
+* Gruppekontrakt Belbin profiler
 
-* Sidste gang - Hvad gjorde vi og hvad nåede vi ikke?
+* Diskussion om projektforslag
 
-* Til næste møde, hvem gør hvad? (NAVN på opgaverne)
+* Diskussion om etivitet 04
 
-* Punkter til vejleder?:
+* Projektanalyse
+
+* Tidsplan
 
 **Referat**
 * Punkt
