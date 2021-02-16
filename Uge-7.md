@@ -1,26 +1,18 @@
 # Tirsdag
 
 **Tidspunkt & Lokation**
-* Punkt
-* Punkt
+* 16/2/2021 
+* Discord og Teams
 
 **Forberedelse**
-* Punkt
-* Punkt
 
 **Dagsorden**
-* Opfølgning på opgaver
-
-* Sidste gang - Hvad gjorde vi og hvad nåede vi ikke?
-
-* Til næste møde, hvem gør hvad? (NAVN på opgaverne)
-
-* Punkter til vejleder?:
+* Påbegyndelse af inceptionsdokument 
+* Vejledermøde
 
 **Referat**
-* Punkt
-* Punkt
-
+* Vi diskuterede med vejleder omkring problemer og hvad problemet er
+* Vi begyndte at skrive første del af inceptionsdokumentet
 
 # Fredag
 
