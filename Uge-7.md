@@ -25,16 +25,12 @@
 * Skriv problemstillinger ned.
 
 **Dagsorden**
-* Gruppekontrakt Belbin profiler
+* Lave nye problemtræer
+
+* Grafisk dokumentation af vores arbejdsprocess
 
 * Diskussion om projektforslag
 
 * Diskussion om etivitet 04
 
-* Projektanalyse
-
-* Tidsplan
-
-**Referat**
-* Punkt
-* Punkt
+* Påbegyndelse af Afgrænsning
