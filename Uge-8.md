@@ -5,8 +5,7 @@
 * Discord/Teams
 
 **Forberedelse**
-* Ingen forberedelse til i dag
-* 
+* Ingen forberedelse til i dag 
 
 **Dagsorden**
 * Dagsorden til 23/02-2021
