@@ -30,7 +30,12 @@
 * Punkt
 
 **Dagsorden**
-* Opfølgning på opgaver
+* Dagsorden til 26/02-2021
+- Faglige Vidensgrundlag
+- Overordnet Kravspecifikation
+    - Use case
+    - Brugsmønsterlister
+- Spørgsmål til TV2
 
 * Sidste gang - Hvad gjorde vi og hvad nåede vi ikke?
 
