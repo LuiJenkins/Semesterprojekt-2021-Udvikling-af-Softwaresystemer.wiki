@@ -1,25 +1,23 @@
-# Tirsdag
+# Tirsdag den 23-02-2021
 
 **Tidspunkt & Lokation**
-* Punkt
-* Punkt
+* 09-16
+* Discord/Teams
 
 **Forberedelse**
-* Punkt
-* Punkt
+* Ingen forberedelse til i dag
+* 
 
 **Dagsorden**
-* Opfølgning på opgaver
+* Dagsorden til 23/02-2021
+- Begynd at tilføje tekst til problemanalysen
+- Se om vi har noget at tilføje til modellerne
 
-* Sidste gang - Hvad gjorde vi og hvad nåede vi ikke?
-
-* Til næste møde, hvem gør hvad? (NAVN på opgaverne)
-
-* Punkter til vejleder?:
 
 **Referat**
-* Punkt
-* Punkt
+* Vi har skrevet Projektets rammer, Formål med inceptionsfasen og problemanalysen færdig. Vi har rettet i vores tekst og i modellerne.
+  Vi har diskuteret, hvilke elementer vores overordnede system skal indeholde.
+
 
 
 # Fredag
