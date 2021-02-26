@@ -22,12 +22,11 @@
 # Fredag
 
 **Tidspunkt & Lokation**
-* Punkt
-* Punkt
+* 09-12
+* Discord
 
 **Forberedelse**
-* Punkt
-* Punkt
+* Ingen forberedelse til i dag
 
 **Dagsorden**
 * Dagsorden til 26/02-2021
@@ -37,12 +36,7 @@
     - Brugsmønsterlister
 - Spørgsmål til TV2
 
-* Sidste gang - Hvad gjorde vi og hvad nåede vi ikke?
-
-* Til næste møde, hvem gør hvad? (NAVN på opgaverne)
-
-* Punkter til vejleder?:
 
 **Referat**
-* Punkt
-* Punkt
+* Vi har i dag fået opstillet spørgsmål til TV2. Begyndt på faglig vidensgrundlag og begyndt på brugsmønster- diagram og model
+
