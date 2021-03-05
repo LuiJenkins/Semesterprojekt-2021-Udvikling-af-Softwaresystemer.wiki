@@ -1,8 +1,8 @@
 # Tirsdag
 
 **Tidspunkt & Lokation**
-* 09-16
-* Punkt
+* 09-16:30
+* Discord
 
 **Forberedelse**
 * Ingen
@@ -13,14 +13,8 @@ Dagsorden 2/3-2021
 - faglige vidensgrundlag
 - lav Use case diagrammer mm.
 
-* Sidste gang - Hvad gjorde vi og hvad nåede vi ikke?
-
-* Til næste møde, hvem gør hvad? (NAVN på opgaverne)
-
-* Punkter til vejleder?:
-
 **Referat**
-* Punkt
+* Vi begyndte på vores faglige vidensgrundlag og lavede vores brugsmønstermodel og brugsmønsterdiagram og kravspecifikationer. Vi fik tilføjet spørgsmål til TV2.
 * Punkt
 
 
