@@ -41,4 +41,4 @@ Inceptionsdokument
 
 **Referat**
 * Vi har samlet vores noter fra mødet med TV2 den 02-03-2021. Retter vores MoSCow model, brugsmønstermodel og brugsmønsterdiagram til at passe med TV2s forventninger. Færdiggjort det faglige vidensgrundlag.
-* Punkt
+* Louie ikke mødt op.
