@@ -32,28 +32,23 @@
 - Færdiggør prioritering. 
 
 **Referat**
-* Punkt
+* Vi begyndte med at diskutere indeholdet af kritiske risici og fik færdiggjort det herefter. Vi fik ikke lavet prioritering.
 * Punkt
 
 # Fredag
 
 **Tidspunkt & Lokation**
-* Punkt
-* Punkt
+* 09-12
+* Discord
 
 **Forberedelse**
-* Punkt
-* Punkt
+* Ingen
 
 **Dagsorden**
-* Opfølgning på opgaver
-
-* Sidste gang - Hvad gjorde vi og hvad nåede vi ikke?
-
-* Til næste møde, hvem gør hvad? (NAVN på opgaverne)
-
-* Punkter til vejleder?:
+* Dagsorden den 12-03-2021
+- Færdiggør prioritering
+- Færdiggør konklusion
+- ret teksten til
 
 **Referat**
-* Punkt
-* Punkt
+* Vi vlagte at splitte op i 2 hold, Morten og Jens skrev prioritering og konklussion færdig. Fwu, Louie og Rasmus rettede teksten i inceptionsdokumentet igennem. Vi sendte inceptionsdokumentet til vejleder og reviewers fra de andre grupper.
